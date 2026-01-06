@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Web Technologies & Software Engineering</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header / Navigation Section -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <div class="logo-section">
+                        <img src="image/logo.jpg" alt="Profile" class="profile-pic-small">
+                        <div class="brand-info">
+                            <h2 class="student-name">Abhinav Angadi</h2>
+                            <p class="semester-dept">Semester 5 | Computer Science</p>
+                        </div>
+                    </div>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Me</a></li>
+                    <li class="nav-item"><a href="#learning" class="nav-link">Learning</a></li>
+                    <li class="nav-item"><a href="#assignments" class="nav-link">Assignments</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-bg-pattern"></div>
+        <div class="home-container">
+            <div class="home-content">
+                <div class="profile-image-wrapper">
+                    <div class="profile-glow"></div>
+                    <img src="image/photo.jpg" alt="Profile Picture" class="profile-image">
+                </div>
+                <div class="home-text">
+                    <h1 class="home-title">Aspiring Full-Stack Developer</h1>
+                    <p class="home-subtitle">Passionate about creating innovative web solutions and building scalable software applications</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title gradient-text">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card glass-effect">
+                        <h3><i class="fas fa-user-graduate"></i> Academic Background</h3>
+                        <p>I am a Computer Science student currently in Semester 5, pursuing a degree in Computer Science Engineering. My academic journey has been focused on understanding the fundamentals of web development, software architecture, and modern programming paradigms.</p>
+                    </div>
+                    
+                    <div class="about-card glass-effect">
+                        <h3><i class="fas fa-heart"></i> Passion & Interest</h3>
+                        <p>My passion lies in Web Development & Software Engineering. I am fascinated by the endless possibilities of creating interactive, user-friendly web applications that solve real-world problems.</p>
+                    </div>
+                    
+                    <div class="about-card glass-effect">
+                        <h3><i class="fas fa-star"></i> Skills Overview</h3>
+                        <div class="skills-overview">
+                            <div class="skill-category">
+                                <div class="skill-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4>Frontend</h4>
+                                <p>HTML, CSS, JavaScript, React</p>
+                            </div>
+                            <div class="skill-category">
+                                <div class="skill-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h4>Backend</h4>
+                                <p>Node.js, Express.js</p>
+                            </div>
+                            <div class="skill-category">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4>Database</h4>
+                                <p>MongoDB, MySQL</p>
+                            </div>
+                            <div class="skill-category">
+                                <div class="skill-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <h4>Programming</h4>
+                                <p>C, C++, Java</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section class="learning" id="learning">
+        <div class="container">
+            <h2 class="section-title gradient-text">Learning Journey</h2>
+            <div class="learning-content">
+                <div class="learning-item glass-effect">
+                    <div class="learning-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Web Technologies</h3>
+                    <p>Exploring modern web development frameworks, responsive design principles, and best practices in frontend development.</p>
+                </div>
+                <div class="learning-item glass-effect">
+                    <div class="learning-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Engineering</h3>
+                    <p>Learning software design patterns, system architecture, version control, and collaborative development methodologies.</p>
+                </div>
+                <div class="learning-item glass-effect">
+                    <div class="learning-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Continuous Growth</h3>
+                    <p>Staying updated with the latest technologies and industry trends through online courses, projects, and hands-on practice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignments Section -->
+    <section class="assignments" id="assignments">
+        <div class="container">
+            <h2 class="section-title gradient-text">Assignments</h2>
+            <div class="assignments-grid">
+                <div class="assignment-card glass-effect">
+                    <div class="assignment-icon">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                    <h3>HTML/CSS Portfolio</h3>
+                    <p>Created a responsive portfolio website using HTML5 and CSS3 with modern design principles.</p>
+                    <span class="assignment-tag">Web Technologies</span>
+                </div>
+                <div class="assignment-card glass-effect">
+                    <div class="assignment-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>JavaScript Applications</h3>
+                    <p>Built interactive web applications using vanilla JavaScript and DOM manipulation.</p>
+                    <span class="assignment-tag">Frontend</span>
+                </div>
+                <div class="assignment-card glass-effect">
+                    <div class="assignment-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>React Projects</h3>
+                    <p>Developed single-page applications using React framework with component-based architecture.</p>
+                    <span class="assignment-tag">Framework</span>
+                </div>
+                <div class="assignment-card glass-effect">
+                    <div class="assignment-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend API</h3>
+                    <p>Created RESTful APIs using Node.js and Express.js with database integration.</p>
+                    <span class="assignment-tag">Backend</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title gradient-text">Technical Skills</h2>
+            <div class="skills-content">
+                <div class="skills-category glass-effect">
+                    <h3><i class="fas fa-language"></i> Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>HTML5</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CSS3</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category glass-effect">
+                    <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>React</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Node.js</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Express.js</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category glass-effect">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>MongoDB</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>MySQL</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title gradient-text">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-effect">
+                    <div class="project-image">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Student Registration System</h3>
+                        <p>Full-stack Student Registration platform with HTML, CSS, JavaScript frontend, Node.js backend, and MongoDB database.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card glass-effect">
+                    <div class="project-image">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Village Job Management</h3>
+                        <p>Full-stack Village Job Management platform with HTML, CSS, JavaScript frontend, Node.js backend, and MySQL database.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Express.js</span>
+                            <span>MySQL</span>
+                        </div>
+                        <a href="https://github.com/Vaibhav-Thabbannavar/Student-portal" class="project-link">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card glass-effect">
+                    <div class="project-image">
+                        <i class="fas fa-blog"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Eduverse</h3>
+                        <p>A Campus Tour application where you can explore the campus and get information about the college.</p>
+                        <div class="project-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                        </div>
+                        <a href="https://github.com/Abhinav-Angadi/Edu-verse" class="project-link">
+                            <span>View Project</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title gradient-text">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item glass-effect">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>abhinavangadi26@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-effect">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+91 97316 25090</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-effect">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>KLE Dr. M.S.Sheshgiri College of Engineering and Technology, Belagavi</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Abhinav-Angadi" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhinav-angadi-8a9359262/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form glass-effect">
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="image/logo.jpg" alt="Logo" class="footer-profile">
+                    <div class="footer-brand">
+                        <h3>Abhinav Angadi</h3>
+                        <p>Full-Stack Developer</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Vaibhav-Thabbannavar" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/vaibhav-thabbannavar-6960542aa/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2024 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
